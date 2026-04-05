@@ -5,14 +5,14 @@ import { getStorage } from "firebase/storage";
 import { getAnalytics } from "firebase/analytics";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD0H4Tva-KDYpLS4B3sZhgUooGKJjDIVCE",
-  authDomain: "classscan-4fc7a.firebaseapp.com",
-  databaseURL: "https://classscan-4fc7a-default-rtdb.europe-west1.firebasedatabase.app",
-  projectId: "classscan-4fc7a",
-  storageBucket: "classscan-4fc7a.firebasestorage.app",
-  messagingSenderId: "246787525858",
-  appId: "1:246787525858:web:f35994e94ce2179c7262bb",
-  measurementId: "G-FS00YJ5CJV"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  databaseURL: import.meta.env.VITE_FIREBASE_DATABASE_URL,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase
