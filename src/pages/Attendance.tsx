@@ -95,7 +95,7 @@ const Attendance = () => {
       const imageBase64 = await compressImage(classImage);
 
       // Send to Flask API for face recognition
-      const flaskApiUrl = "https://web-production-4718b1.up.railway.app";
+      const flaskApiUrl = import.meta.env.VITE_API_URL;
       console.log("Flask API URL:", flaskApiUrl);
       console.log("Sending class image for processing");
       
